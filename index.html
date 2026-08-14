@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Graffix | Street Art Commission Platform</title>
+
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: "class"
+        };
+    </script>
+
+   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+   
+
+    <nav class="navbar">
+
+        <div class="nav-container">
+
+
+           
+
+            <a href="#home" class="logo">
+
+                GRAFFIX<span>.</span>
+
+            </a>
+
+
+           
+
+            <div class="desktop-menu">
+
+                <a href="#home">
+                    Home
+                </a>
+
+                <a href="#artists">
+                    Artists
+                </a>
+
+                <a href="#gallery">
+                    Gallery
+                </a>
+
+                <a href="#calculator">
+                    Calculator
+                </a>
+
+                <a href="#inquiry">
+                    Commission
+                </a>
+
+            </div>
+
+
+
+            <div class="nav-controls">
+
+
+               
+
+                <button
+                    id="rtlBtn"
+                    class="control-btn"
+                    title="Toggle RTL / LTR"
+                >
+
+                    RTL
+
+                </button>
+
+
+               
+
+                <button
+                    id="themeBtn"
+                    class="control-btn"
+                    title="Toggle Theme"
+                >
+
+                    ☾
+
+                </button>
+
+
+                
+
+                <button
+                    id="menuBtn"
+                    class="control-btn mobile-menu-btn"
+                >
+
+                    ☰
+
+                </button>
+
+
+            </div>
+
+        </div>
+
+
+        
+
+        <div
+            id="mobileMenu"
+            class="mobile-menu"
+        >
+
+            <a href="#home">
+                Home
+            </a>
+
+            <a href="#artists">
+                Artists
+            </a>
+
+            <a href="#gallery">
+                Gallery
+            </a>
+
+            <a href="#calculator">
+                Calculator
+            </a>
+
+            <a href="#inquiry">
+                Commission
+            </a>
+
+        </div>
+
+    </nav>
+
+
+
+    
+
+    <section
+        id="home"
+        class="hero"
+    >
+
+        <div class="hero-content">
+
+
+            
+
+            <div class="hero-text">
+
+
+                <span class="badge">
+
+                    STREET ART • MURALS • CUSTOM WALLS
+
+                </span>
+
+
+                <h1>
+
+                    TURN
+                    <br>
+
+                    <span>WALLS</span>
+
+                    <br>
+
+                    INTO STORIES.
+
+                </h1>
+
+
+                <p>
+
+                    Discover independent graffiti artists,
+                    explore their work and commission a custom
+                    mural for your home, brand, café or public space.
+
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="#artists"
+                        class="btn-primary"
+                    >
+
+                        Explore Artists ↗
+
+                    </a>
+
+
+                    <a
+                        href="#inquiry"
+                        class="btn-secondary"
+                    >
+
+                        Start a Commission
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            
+
+            <div class="hero-image-container">
+
+                <img
+                    src="https://images.unsplash.com/photo-1549490349-8643362247b5?auto=format&fit=crop&w=1200&q=85"
+                    alt="Street Art Graffiti"
+                >
+
+
+                <div class="hero-label">
+
+                    MAKE IT LOUD.
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    
+
+    <section
+        id="artists"
+        class="section"
+    >
+
+
+       
+
+        <div class="section-header">
+
+            <div>
+
+                <p class="section-kicker">
+
+                    01 / ARTISTS
+
+                </p>
+
+
+                <h2 class="section-title">
+
+                    Find your style.
+
+                </h2>
+
+            </div>
+
+
+            <p id="artistCount">
+
+                0 artists available
+
+            </p>
+
+        </div>
+
+
+
+        
+
+        <div class="filters">
+
+
+           
+
+            <select id="cityFilter">
+
+                <option value="all">
+
+                    All Cities
+
+                </option>
+
+                <option value="Chennai">
+
+                    Chennai
+
+                </option>
+
+                <option value="Bengaluru">
+
+                    Bengaluru
+
+                </option>
+
+                <option value="Mumbai">
+
+                    Mumbai
+
+                </option>
+
+                <option value="Delhi">
+
+                    Delhi
+
+                </option>
+
+            </select>
+
+
+
+            
+
+            <select id="styleFilter">
+
+                <option value="all">
+
+                    All Styles
+
+                </option>
+
+                <option value="Wildstyle">
+
+                    Wildstyle
+
+                </option>
+
+                <option value="Illustration">
+
+                    Illustration
+
+                </option>
+
+                <option value="Typography">
+
+                    Typography
+
+                </option>
+
+                <option value="Abstract">
+
+                    Abstract
+
+                </option>
+
+            </select>
+
+
+
+            
+
+            <select id="priceFilter">
+
+                <option value="all">
+
+                    All Prices
+
+                </option>
+
+                <option value="10000">
+
+                    Under ₹10K
+
+                </option>
+
+                <option value="25000">
+
+                    Under ₹25K
+
+                </option>
+
+                <option value="50000">
+
+                    Under ₹50K
+
+                </option>
+
+            </select>
+
+        </div>
+
+
+
+       
+
+        <div
+            id="artistGrid"
+            class="artist-grid"
+        >
+
+           
+
+        </div>
+
+    </section>
+
+
+
+  
+
+    <section
+        id="gallery"
+        class="gallery-section"
+    >
+
+        <div class="section">
+
+
+            <p class="section-kicker">
+
+                02 / GALLERY
+
+            </p>
+
+
+            <h2 class="section-title">
+
+                Walls with attitude.
+
+            </h2>
+
+
+            
+
+            <div
+                id="galleryGrid"
+                class="gallery-grid"
+            >
+
+                
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    
+
+    <section
+        id="calculator"
+        class="section"
+    >
+
+        <div class="calculator">
+
+
+           
+
+            <div>
+
+                <p class="section-kicker">
+
+                    03 / CALCULATOR
+
+                </p>
+
+
+                <h2 class="section-title">
+
+                    Price your wall.
+
+                </h2>
+
+
+                <p class="description">
+
+                    Get an instant estimate based on wall
+                    dimensions, artwork complexity and finish.
+
+                </p>
+
+
+
+                <div class="calculator-form">
+
+
+                   
+
+                    <label>
+
+                        Wall Width (ft)
+
+                        <input
+                            id="wallWidth"
+                            type="number"
+                            min="1"
+                            value="12"
+                        >
+
+                    </label>
+
+
+
+                   
+
+                    <label>
+
+                        Wall Height (ft)
+
+                        <input
+                            id="wallHeight"
+                            type="number"
+                            min="1"
+                            value="8"
+                        >
+
+                    </label>
+
+
+
+                    
+
+                    <label>
+
+                        Artwork Style
+
+                        <select id="complexity">
+
+                            <option value="1">
+
+                                Simple — ₹90 / sq.ft
+
+                            </option>
+
+                            <option
+                                value="1.35"
+                                selected
+                            >
+
+                                Detailed — ₹120 / sq.ft
+
+                            </option>
+
+                            <option value="1.8">
+
+                                Premium — ₹160 / sq.ft
+
+                            </option>
+
+                        </select>
+
+                    </label>
+
+
+
+                    
+
+                    <label>
+
+                        Finish
+
+                        <select id="finish">
+
+                            <option value="0">
+
+                                Standard
+
+                            </option>
+
+                            <option value="5000">
+
+                                UV Protective +₹5,000
+
+                            </option>
+
+                            <option value="9000">
+
+                                Premium Anti-Fade +₹9,000
+
+                            </option>
+
+                        </select>
+
+                    </label>
+
+                </div>
+
+            </div>
+
+
+
+            
+
+            <div class="price-card">
+
+
+                <p>
+
+                    ESTIMATED COMMISSION
+
+                </p>
+
+
+                <div id="areaResult">
+
+                    96 sq.ft
+
+                </div>
+
+
+                <h3 id="priceResult">
+
+                    ₹11,520
+
+                </h3>
+
+
+                <p class="price-description">
+
+                    Estimate only. Final pricing depends on
+                    artist, surface condition, design detail,
+                    materials and travel.
+
+                </p>
+
+
+                <a
+                    href="#inquiry"
+                    class="btn-primary"
+                >
+
+                    Request a Quote ↗
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    
+
+    <section
+        id="inquiry"
+        class="inquiry-section"
+    >
+
+        <div class="inquiry-container">
+
+
+           
+
+            <div>
+
+                <p class="section-kicker lime">
+
+                    04 / COMMISSION
+
+                </p>
+
+
+                <h2>
+
+                    LET'S PAINT
+
+                    <br>
+
+                    YOUR WALL.
+
+                </h2>
+
+
+                <p>
+
+                    Tell us what you have in mind.
+                    Upload a wall photo and our team
+                    can match you with the right artist.
+
+                </p>
+
+            </div>
+
+
+
+            
+
+            <form id="inquiryForm">
+
+
+                
+
+                <div class="form-row">
+
+                    <input
+                        type="text"
+                        name="name"
+                        placeholder="Your Name"
+                        required
+                    >
+
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Email Address"
+                        required
+                    >
+
+                </div>
+
+
+
+                
+
+                <div class="form-row">
+
+                    <input
+                        type="text"
+                        name="city"
+                        placeholder="Project City"
+                        required
+                    >
+
+
+                    <input
+                        type="number"
+                        name="budget"
+                        placeholder="Budget ₹"
+                    >
+
+                </div>
+
+
+
+                
+
+                <textarea
+                    name="brief"
+                    placeholder="Tell us about your wall, theme, size and ideas..."
+                    required
+                ></textarea>
+
+
+
+                
+
+                <label class="upload-box">
+
+                    <input
+                        id="imageUpload"
+                        type="file"
+                        accept="image/*"
+                        hidden
+                    >
+
+
+                    <span>
+
+                        ＋
+
+                    </span>
+
+
+                    <strong>
+
+                        Upload Wall / Project Image
+
+                    </strong>
+
+
+                    <small id="fileName">
+
+                        PNG, JPG or WEBP
+
+                    </small>
+
+                </label>
+
+
+
+                
+
+                <div
+                    id="imagePreview"
+                    class="image-preview"
+                >
+
+                    <img
+                        id="previewImg"
+                        alt="Uploaded Wall Preview"
+                    >
+
+                </div>
+
+
+
+                
+
+                <button
+                    type="submit"
+                    class="btn-lime"
+                >
+
+                    Send Project Inquiry ↗
+
+                </button>
+
+
+
+               
+
+                <p
+                    id="formMessage"
+                    class="form-message"
+                ></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+
+   
+
+    <footer>
+
+        <div>
+
+            <span>
+
+                © 2026 GRAFFIX
+
+            </span>
+
+
+            <span>
+
+                Built for artists, brands & bold walls.
+
+            </span>
+
+        </div>
+
+    </footer>
+
+
+
+   
+
+    <div
+        id="modal"
+        class="modal"
+    >
+
+
+        
+
+        <button
+            id="closeModal"
+            class="close-modal"
+        >
+
+            ×
+
+        </button>
+
+
+       
+
+        <div class="modal-content">
+
+
+            <img
+                id="modalImg"
+                alt="Gallery Preview"
+            >
+
+
+            <div id="modalCaption">
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
